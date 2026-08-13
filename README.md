@@ -1,0 +1,2 @@
+# 8db6a7691d7dfd1b-church-ministry-user-authentic
+Professional church ministry digital template — without the professional price tag.  Professional formatting tested across different screen sizes and printers. Ready to use immediately — open, fill in your details, done.  ## What's Included  - Church Ministry User Authentication And Access Control — fully configured and ready to use - Fully editabl
